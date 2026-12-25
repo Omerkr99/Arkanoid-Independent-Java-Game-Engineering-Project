@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="javafx-21">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/libs/javafx/javafx-base-21.0.13-win.jar!/" />
+      <root url="jar://$PROJECT_DIR$/libs/javafx/javafx-graphics-21.0.13-win.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
