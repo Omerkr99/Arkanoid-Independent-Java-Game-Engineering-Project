@@ -1,6 +1,14 @@
-# My Game
+# Arkanoid — Independent Java Game Engineering Project
 
-A retro brick-breaker written in Java and JavaFX: six levels, special blocks, falling power-ups and a final boss fight.
+Originally developed as part of an academic object-oriented programming course, the project evolved into an independently extended desktop game application focused on software architecture, maintainability, and technical experimentation.
+
+Rather than limiting development to the original academic requirements, I explored how the existing codebase could support additional systems and increasingly complex interactions. This included custom power-ups, dynamic entities, boss encounters, audio management, and expanded gameplay mechanics.
+
+A major engineering objective was to separate the core game logic from its rendering infrastructure and migrate the application toward JavaFX. The process provided practical experience in software modernization, framework migration, real-time application development, geometric algorithms, event-driven programming, and debugging.
+
+The project represents my ability to take an existing software system, understand its architecture, identify opportunities for improvement, and independently expand it beyond its original specification.
+
+**Technologies:** Java, JavaFX, Object-Oriented Programming, Computational Geometry, Event-Driven Architecture, Modular Software Design.
 
 ![Gameplay](docs/screenshot.png)
 
